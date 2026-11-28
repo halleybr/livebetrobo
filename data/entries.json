@@ -15,9 +15,9 @@
     "lps_at_entry": 70.5,
     "confidence": "Alta",
     "entered_at": "2026-11-28T13:03:04.890368+00:00",
-    "status": "ativa",
-    "settled_at": null,
-    "final_score": null,
-    "note": null
+    "status": "n_d",
+    "settled_at": "2026-11-28T18:26:19.616764+00:00",
+    "final_score": "0 x 0",
+    "note": "Mercado de escanteios sem dado final disponível (N/D)"
   }
 ]
