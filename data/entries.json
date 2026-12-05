@@ -15,9 +15,9 @@
     "lps_at_entry": 70.0,
     "confidence": "Alta",
     "entered_at": "2026-12-05T13:46:56.729529+00:00",
-    "status": "ativa",
-    "settled_at": null,
-    "final_score": null,
+    "status": "green",
+    "settled_at": "2026-12-05T17:25:04.619085+00:00",
+    "final_score": "1 x 2",
     "note": null
   }
 ]
