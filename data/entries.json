@@ -15,10 +15,10 @@
     "lps_at_entry": 73.3,
     "confidence": "Alta",
     "entered_at": "2026-12-06T10:58:26.087421+00:00",
-    "status": "ativa",
-    "settled_at": null,
-    "final_score": null,
-    "note": null
+    "status": "n_d",
+    "settled_at": "2026-12-06T13:12:51.576553+00:00",
+    "final_score": "0 x 0",
+    "note": "Mercado de escanteios sem dado final disponível (N/D)"
   },
   {
     "id": 571006,
