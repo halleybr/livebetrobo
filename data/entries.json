@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": 586412,
+    "league": "England League 1",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "home_score_at_entry": 1,
+    "away_score_at_entry": 1,
+    "minute_at_entry": 88,
+    "market": "Over 0.5 gol",
+    "corner_market": "Over +8.5 escanteios",
+    "entry_type": "both",
+    "odd": null,
+    "prob": null,
+    "lps_at_entry": 75.4,
+    "confidence": "Alta",
+    "entered_at": "2026-12-15T21:30:11.788248+00:00",
+    "status": "ativa",
+    "settled_at": null,
+    "final_score": null,
+    "note": null
+  }
+]
