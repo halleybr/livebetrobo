@@ -15,10 +15,10 @@
     "lps_at_entry": 71.0,
     "confidence": "Alta",
     "entered_at": "2027-01-01T16:31:55.136574+00:00",
-    "status": "ativa",
-    "settled_at": null,
-    "final_score": null,
-    "note": null
+    "status": "n_d",
+    "settled_at": "2027-01-01T19:32:40.803611+00:00",
+    "final_score": "0 x 2",
+    "note": "Mercado de escanteios sem dado final disponível (N/D)"
   },
   {
     "id": 599632,
@@ -36,9 +36,9 @@
     "lps_at_entry": 74.1,
     "confidence": "Alta",
     "entered_at": "2027-01-01T16:31:55.136570+00:00",
-    "status": "ativa",
-    "settled_at": null,
-    "final_score": null,
+    "status": "green",
+    "settled_at": "2027-01-01T19:32:40.803618+00:00",
+    "final_score": "1 x 2",
     "note": null
   },
   {
@@ -57,9 +57,9 @@
     "lps_at_entry": 74.1,
     "confidence": "Alta",
     "entered_at": "2027-01-01T16:31:55.136563+00:00",
-    "status": "ativa",
-    "settled_at": null,
-    "final_score": null,
+    "status": "green",
+    "settled_at": "2027-01-01T19:32:40.803621+00:00",
+    "final_score": "3 x 2",
     "note": null
   }
 ]
